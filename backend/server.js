@@ -9,7 +9,7 @@ app.use(cors());
 app.use(express.json());
 
 // MongoDB connection
-mongoose.connect("YOUR_MONGODB_ATLAS_URI", {
+mongoose.connect("mongodb+srv://fate_collections:Bgs8Psvhz4cHGZZn@harold0823.fho8yq1.mongodb.net/", {
   useNewUrlParser: true,
   useUnifiedTopology: true
 });

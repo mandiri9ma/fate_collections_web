@@ -1,19 +1,17 @@
 {
-  "name": "exit",
+  "name": "fate-collections-backend",
   "version": "1.0.0",
-  "description": "",
+  "description": "Backend for Fate Collections sports card marketplace",
   "license": "ISC",
-  "author": "",
-  "type": "commonjs",
+  "author": "Gracelle",
   "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js"
   },
   "dependencies": {
-    "cors": "^2.8.6",
-    "dotenv": "^17.4.2",
-    "express": "^5.2.1",
-    "mongoose": "^9.5.0"
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "mongoose": "^7.6.3"
   }
 }
