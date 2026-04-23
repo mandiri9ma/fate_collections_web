@@ -1,0 +1,106 @@
+body {
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(135deg, indigo, midnightblue, deeppink);
+  color: gold;
+  margin: 0;
+  text-align: center;
+}
+
+header {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: gold;
+}
+
+nav a {
+  color: gold;
+  margin: 0 1rem;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 4rem 2rem;
+  background: radial-gradient(circle, indigo 30%, midnightblue 70%);
+  color: gold;
+}
+
+.cta {
+  background: linear-gradient(to right, deeppink, purple);
+  border: 2px solid gold;
+  color: white;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 3rem 0;
+}
+
+.feature {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid gold;
+  border-radius: 15px;
+  padding: 2rem;
+  width: 250px;
+  box-shadow: 0 0 20px gold;
+}
+
+.collections {
+  margin: 3rem 0;
+}
+
+.collection-grid {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.collection {
+  background: linear-gradient(to bottom right, indigo, deeppink);
+  border: 2px solid gold;
+  border-radius: 15px;
+  padding: 2rem;
+  width: 200px;
+  box-shadow: 0 0 15px gold;
+}
+
+.product-card {
+  border: 2px solid gold;
+  border-radius: 15px;
+  box-shadow: 0 0 15px gold;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.product-card:hover {
+  transform: translateY(-10px) rotateY(5deg);
+  box-shadow: 0 0 25px gold;
+}
+
+.card-title {
+  font-weight: bold;
+}
+
+.card-img-top {
+  border-bottom: 2px solid gold;
+}
+
+
+footer {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  color: gold;
+}

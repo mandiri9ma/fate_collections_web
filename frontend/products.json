@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Baseball Rookie Card",
+    "description": "Mint condition, 2024 edition.",
+    "image": "images/baseball-card.jpg"
+  },
+  {
+    "title": "Basketball Legend Card",
+    "description": "Rare holographic edition.",
+    "image": "images/basketball-card.jpg"
+  },
+  {
+    "title": "Football Star Card",
+    "description": "Limited release collector’s item.",
+    "image": "images/football-card.jpg"
+  }
+]

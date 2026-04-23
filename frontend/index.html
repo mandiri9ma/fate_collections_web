@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fate Collections</title>
+  <!-- Latest Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+    <div class="container">
+      <a class="navbar-brand text-gold fs-2 fw-bold" href="#">Fate Collections</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link text-gold" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-gold" href="#">Shop</a></li>
+          <li class="nav-item"><a class="nav-link text-gold" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link text-gold" href="#">Contact</a></li>
+        </ul>
+        <div class="ms-3 d-flex align-items-center">
+          <i class="bi bi-cart-fill text-gold fs-4 me-3"></i>
+          <i class="bi bi-person-circle text-gold fs-4"></i>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center py-5">
+    <h1 class="display-4 fw-bold text-gold">BUY • SELL • TRADE</h1>
+    <p class="lead text-light">Your Premiere Sports Card Destination</p>
+    <button class="btn btn-lg btn-gradient mt-3">SHOP NOW</button>
+  </section>
+
+  <!-- Features -->
+  <section class="container text-center my-5">
+    <div class="row justify-content-center">
+      <div class="col-md-4 mb-4">
+        <div class="feature-card p-4 rounded-4">
+          <i class="bi bi-star-fill fs-1 text-gold mb-3"></i>
+          <h3 class="text-gold">Latest Arrivals</h3>
+          <p class="text-light">Shop the Newest Cards</p>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="feature-card p-4 rounded-4">
+          <i class="bi bi-cash-stack fs-1 text-gold mb-3"></i>
+          <h3 class="text-gold">Sell Your Cards</h3>
+          <p class="text-light">Get Top Dollar for Your Cards</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collections -->
+  <section class="collections text-center py-5">
+    <h2 class="text-gold mb-4">FEATURED COLLECTIONS</h2>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-3 mb-4">
+          <div class="collection-card">Sports Cards</div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="collection-card">TCG Cards</div>
+        </div>
+        <div class="col-md-3 mb-4">
+          <div class="collection-card">Vintage Cards</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid -->
+<section class="container my-5">
+  <h2 class="text-gold text-center mb-4">Browse Our Inventory</h2>
+  <div class="row g-4">
+    <!-- Product Card -->
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card card h-100">
+        <img src="images/baseball-card.jpg" class="card-img-top" alt="Baseball Card">
+        <div class="card-body text-center">
+          <h5 class="card-title text-gold">Baseball Rookie Card</h5>
+          <p class="card-text text-light">Mint condition, 2024 edition.</p>
+          <button class="btn btn-gradient">View Details</button>
+        </div>
+      </div>
+    </div>
+    <!-- Repeat for more products -->
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card card h-100">
+        <img src="images/basketball-card.jpg" class="card-img-top" alt="Basketball Card">
+        <div class="card-body text-center">
+          <h5 class="card-title text-gold">Basketball Legend Card</h5>
+          <p class="card-text text-light">Rare holographic edition.</p>
+          <button class="btn btn-gradient">View Details</button>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4 col-sm-6">
+      <div class="product-card card h-100">
+        <img src="images/football-card.jpg" class="card-img-top" alt="Football Card">
+        <div class="card-body text-center">
+          <h5 class="card-title text-gold">Football Star Card</h5>
+          <p class="card-text text-light">Limited release collector’s item.</p>
+          <button class="btn btn-gradient">View Details</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Product Grid -->
+<section class="container my-5">
+  <h2 class="text-gold text-center mb-4">Browse Our Inventory</h2>
+  <div id="product-grid" class="row g-4"></div>
+</section>
+
+<!-- Load Bootstrap + JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+
+  <!-- Footer -->
+  <footer class="text-center py-4 bg-dark text-gold">
+    <div class="d-flex justify-content-center flex-wrap gap-3 mb-3">
+      <div>🚚 Fast Shipping</div>
+      <div>🔒 Secure Payments</div>
+      <div>🎧 Customer Support</div>
+      <div>✅ Satisfaction Guaranteed</div>
+    </div>
+    <p>© 2026 Fate Collections. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
